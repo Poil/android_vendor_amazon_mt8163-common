@@ -4,6 +4,6 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq ($(filter douglas giza,$(TARGET_DEVICE)),)
+ifneq ($(filter douglas giza a3a40,$(TARGET_DEVICE)),)
 
 endif
